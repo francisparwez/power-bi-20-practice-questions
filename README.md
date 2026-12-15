@@ -8,9 +8,17 @@ A beginner-friendly Power BI project for practising data cleaning, basic calcula
 power-bi-20-practice-questions/
 ├── dataset/
 │   └── sales-raw-data.csv
+├── screenshots/
+│   └── dashboards.png
 ├── power-bi-20-practice-questions.pbix
 └── README.md
 ```
+
+### Dashboard Preview
+
+The dashboard currently contains four KPI cards showing total sales, total profit, total quantity, and total orders.
+
+![Power BI dashboard showing Total Sales, Total Profit, Total Quantity, and Total Orders](screenshots/dashboards.png)
 
 ## Dataset Overview
 
@@ -43,7 +51,7 @@ The dataset is intentionally raw and includes missing values and duplicate recor
 - [x] **4. Total sales card:** Created a Card visual using `Sales` with the aggregation set to Sum. Changed the `Sales` column from Text to Decimal Number so it could be aggregated, then formatted the result as PKR currency. The Card displays approximately **Rs3.84M** in total sales.
 - [x] **5. Total profit card:** Created a Card visual using `Profit` with the aggregation set to Sum and formatted the result as PKR currency. The Card displays approximately **Rs720.25K** in total profit.
 - [x] **6. Total quantity card:** Created a Card visual using `Quantity` with the aggregation set to Sum. Confirmed that the column uses the Whole Number data type and renamed the visual label to `Total Quantity`. The Card displays **434** total units sold.
-- [ ] **7. Total orders card:** Create a Card visual showing the number of unique orders using `OrderID`.
+- [x] **7. Total orders card:** Created a Card visual using `OrderID` with the aggregation set to Count (Distinct) to count unique orders. Renamed the visual label to `Total Orders`. The Card displays **149** unique orders, matching the 149 distinct `OrderID` values in the cleaned dataset.
 - [ ] **8. Average order value:** Calculate the average amount spent per order.
 
 ### Level 2 — Basic Visualisations
@@ -136,7 +144,7 @@ Work through the questions in order rather than starting with the final dashboar
 - Checking column data types
 - Finding and handling missing values
 - Identifying and removing duplicates
-- Creating Card visuals and basic aggregations
+- Creating Card visuals and basic aggregations, including distinct counts
 - Building bar, column, donut, line, and table visuals
 - Using Top N filters and sorting
 - Analysing date hierarchies and monthly trends
