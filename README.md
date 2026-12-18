@@ -16,9 +16,9 @@ power-bi-20-practice-questions/
 
 ### Dashboard Preview
 
-The dashboard currently contains four KPI cards showing total sales, total profit, total quantity, and total orders.
+The dashboard currently contains five KPI cards showing total sales, total profit, total quantity, total orders, and average order value.
 
-![Power BI dashboard showing Total Sales, Total Profit, Total Quantity, and Total Orders](screenshots/dashboards.png)
+![Power BI dashboard showing Total Sales, Total Profit, Total Quantity, Total Orders, and Average Order Value](screenshots/dashboards.png)
 
 ## Dataset Overview
 
@@ -52,7 +52,7 @@ The dataset is intentionally raw and includes missing values and duplicate recor
 - [x] **5. Total profit card:** Created a Card visual using `Profit` with the aggregation set to Sum and formatted the result as PKR currency. The Card displays approximately **Rs720.25K** in total profit.
 - [x] **6. Total quantity card:** Created a Card visual using `Quantity` with the aggregation set to Sum. Confirmed that the column uses the Whole Number data type and renamed the visual label to `Total Quantity`. The Card displays **434** total units sold.
 - [x] **7. Total orders card:** Created a Card visual using `OrderID` with the aggregation set to Count (Distinct) to count unique orders. Renamed the visual label to `Total Orders`. The Card displays **149** unique orders, matching the 149 distinct `OrderID` values in the cleaned dataset.
-- [ ] **8. Average order value:** Calculate the average amount spent per order.
+- [x] **8. Average order value:** Created an `Average Order Value` DAX measure using `DIVIDE(SUM('sales-raw-data'[Sales]), DISTINCTCOUNT('sales-raw-data'[OrderID]))` to calculate total sales divided by the number of unique orders. Formatted the measure as PKR currency with two decimal places and added it to a Card visual. The Card displays approximately **Rs25.77K** per order.
 
 ### Level 2 — Basic Visualisations
 
@@ -144,7 +144,7 @@ Work through the questions in order rather than starting with the final dashboar
 - Checking column data types
 - Finding and handling missing values
 - Identifying and removing duplicates
-- Creating Card visuals and basic aggregations, including distinct counts
+- Creating Card visuals and basic aggregations, including distinct counts and DAX measures
 - Building bar, column, donut, line, and table visuals
 - Using Top N filters and sorting
 - Analysing date hierarchies and monthly trends
